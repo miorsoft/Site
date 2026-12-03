@@ -52,6 +52,15 @@ https://miorsoft.github.io/Site/index.html
 
 CHANGELOG:
 
+2026-12-03 (V12.96)
+- The size of the morsels has been reduced.
+- Improved interaction between creatures and bushes: (collision detection is performed by approximating the creature's shape as a capsule and taking the height of the bushes into account)
+- Change to the naming convention for creatures: the name now comes first, followed by two "surnames" derived from the given names of the father and the mother. Previously, the full name of the creatures consisted first of a surname -derived from the father’s given name- followed by their own given name.
+- A change has been made to the crossover process: the selection of the more significant parent now involves a greater degree of randomness, whereas previously, the older parent was predominantly chosen as the more significant one.
+- Stats button: added Warning Message. (This feature is unstable and may crash)
+- Bug fix: the program no longer crashes if you click "Clone this" without having selected any creature.
+
+
 2026-11-30 (V12.0)
 - Completely revamped user interface (buttons, checkboxes, drop-down menus, etc.). Controls remain consistent with previous versions.
 - Rendering of the brain (neural network) and "status" refined.
